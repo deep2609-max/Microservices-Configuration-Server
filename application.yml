@@ -1,6 +1,5 @@
-spring:
-  application:
-    name: Config-Default
+test:
+  message: hello-from-config-server
 
 eureka:
   instance:
